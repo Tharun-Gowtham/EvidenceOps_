@@ -1,0 +1,33 @@
+# Secrets - never commit
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# FAISS index (auto-rebuilt on first run)
+data/faiss_index/
+
+# Persistent memory (auto-created at runtime)
+data/incident_memory.json
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

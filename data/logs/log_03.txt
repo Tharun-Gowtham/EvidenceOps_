@@ -1,0 +1,4 @@
+2026-11-23 11:05:12.890 [WARN] [payment-processor-7b49f9-x2k8l] JVM heap utilization reached 96.8% (1020MB/1024MB)
+2026-11-23 11:05:15.340 [CRITICAL] [kernel] Memory cgroup out of memory: Kill process 18241 (java) score 1012 or sacrifice child
+2026-11-23 11:05:16.002 [FATAL] [kubelet] Pod payment-processor-7b49f9-x2k8l container payment-api terminated with exit code 137 (OOMKilled)
+2026-11-23 11:05:17.110 [ERROR] [ingress-controller] Upstream payment-processor abruptly closed connection while reading response header

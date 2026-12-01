@@ -1,0 +1,4 @@
+2026-11-23 08:30:05.112 [ERROR] [api-gateway] [ssl-handshake] SSLError: certificate verify failed: certificate has expired (_ssl.c:1129)
+2026-11-23 08:30:05.118 [ERROR] [api-gateway] [ingress] SSL alert number 45: certificate expired for domain api.production.internal
+2026-11-23 08:30:06.401 [CRITICAL] [client-proxy] TLS handshake failed: remote error: tls: bad certificate (validity ended 2026-11-23T00:00:00Z)
+2026-11-23 08:30:07.012 [ERROR] [api-gateway] Dropping HTTPS traffic on port 443 due to invalid TLS credentials

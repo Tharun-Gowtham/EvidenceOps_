@@ -1,0 +1,4 @@
+2026-11-23 16:45:10.220 [WARN] [analytics-engine-node1] System CPU load average 32.4 on 8-core CPU (utilization 99.4%)
+2026-11-23 16:45:12.510 [ERROR] [analytics-engine] ThreadPoolExecutor thread starvation: 128 of 128 worker threads locked in heavy computation
+2026-11-23 16:45:15.890 [CRITICAL] [analytics-engine] HealthCheckTimeout: /healthz worker thread unresponsive after 10000ms
+2026-11-23 16:45:18.120 [ERROR] [load-balancer] Backend analytics-engine marked unhealthy due to request timeouts under high CPU pressure

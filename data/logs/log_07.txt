@@ -1,0 +1,4 @@
+2026-11-23 13:10:45.312 [ERROR] [kubelet] Liveness probe failed: HTTP probe failed with statuscode: 500
+2026-11-23 13:10:48.019 [FATAL] [inventory-service] Container inventory-api failed during startup check, status CrashLoopBackOff
+2026-11-23 13:10:50.120 [CRITICAL] [kubelet] Back-off 40s restarting failed container inventory-api in pod inventory-service-58dc7b944c-9km2p
+2026-11-23 13:10:52.440 [WARN] [ingress-nginx] Pod inventory-service-58dc7b944c-9km2p removed from service endpoints due to failed readiness probe

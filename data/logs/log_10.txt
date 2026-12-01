@@ -1,0 +1,4 @@
+2026-11-23 17:33:10.512 [ERROR] [billing-sync] Third-party payment gateway HTTP request failed: POST https://api.stripe-external-gateway.com/v1/settlements
+2026-11-23 17:33:41.210 [FATAL] [billing-sync] requests.exceptions.HTTPError: 504 Server Error: Gateway Time-out for url: https://api.stripe-external-gateway.com/v1/settlements
+2026-11-23 17:33:42.019 [CRITICAL] [billing-sync] Payment webhook signature verification failed: received corrupt HMAC payload from upstream provider
+2026-11-23 17:33:43.780 [ERROR] [billing-sync] Settlement sync batch id=sync_7718 aborted due to partner upstream downtime

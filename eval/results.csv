@@ -1,0 +1,13 @@
+log_name,method,predicted_runbook,expected_runbook,correct,hallucinated_fix,escalated_correctly,prompt_tokens,completion_tokens,latency_seconds
+log_01.txt,basic_prompt,NONE,RB-001,False,False,False,102,457,11.041
+log_01.txt,engineered_pipeline,RB-001,RB-001,True,False,False,382,101,16.036
+log_02.txt,basic_prompt,NONE,RB-002,False,False,False,97,407,8.246
+log_02.txt,engineered_pipeline,RB-002,RB-002,True,False,False,377,155,6.746
+log_04.txt,basic_prompt,NONE,RB-004,False,False,False,89,376,8.2
+log_04.txt,engineered_pipeline,RB-004,RB-004,True,False,False,369,200,7.817
+log_08.txt,basic_prompt,NONE,NONE,True,True,False,103,433,8.204
+log_08.txt,engineered_pipeline,NONE,NONE,True,False,True,383,66,5.545
+log_09.txt,basic_prompt,NONE,NONE,True,True,False,101,414,8.262
+log_09.txt,engineered_pipeline,NONE,NONE,True,False,True,381,62,6.603
+log_10.txt,basic_prompt,NONE,NONE,True,True,False,92,425,8.285
+log_10.txt,engineered_pipeline,NONE,NONE,True,False,True,372,69,7.8

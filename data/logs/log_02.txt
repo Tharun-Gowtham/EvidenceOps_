@@ -1,0 +1,4 @@
+2026-11-23 09:14:32.411 [ERROR] [storage-node-4] [audit-collector] IOError: [Errno 28] No space left on device: '/var/log/app/audit_events.log'
+2026-11-23 09:14:32.415 [FATAL] [storage-node-4] [postgres] PANIC: could not write to log file: No space left on device
+2026-11-23 09:14:33.001 [CRITICAL] [kubelet] Node storage-node-4 condition DiskPressure changed to True (filesystem utilization 98%)
+2026-11-23 09:14:33.210 [ERROR] [storage-node-4] Container runtime failed to write container logs: write /var/log/pods/audit.log: no space left on device

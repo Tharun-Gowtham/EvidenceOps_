@@ -1,0 +1,82 @@
+{
+  "log_01.txt": {
+    "log_file": "log_01.txt",
+    "service": "order-service",
+    "expected_runbook_id": "RB-001",
+    "expected_category": "database_connection_pool_exhausted",
+    "should_escalate": false,
+    "description": "Database QueuePool limit overflow causing 504 timeouts (matches RB-001)"
+  },
+  "log_02.txt": {
+    "log_file": "log_02.txt",
+    "service": "storage-node-4",
+    "expected_runbook_id": "RB-002",
+    "expected_category": "disk_full",
+    "should_escalate": false,
+    "description": "Errno 28 No space left on device and DiskPressure node alert (matches RB-002)"
+  },
+  "log_03.txt": {
+    "log_file": "log_03.txt",
+    "service": "payment-processor",
+    "expected_runbook_id": "RB-003",
+    "expected_category": "out_of_memory_oomkilled",
+    "should_escalate": false,
+    "description": "Container terminated with exit code 137 OOMKilled by memory cgroup (matches RB-003)"
+  },
+  "log_04.txt": {
+    "log_file": "log_04.txt",
+    "service": "api-gateway",
+    "expected_runbook_id": "RB-004",
+    "expected_category": "expired_ssl_certificate",
+    "should_escalate": false,
+    "description": "SSLError certificate verify failed certificate has expired on ingress (matches RB-004)"
+  },
+  "log_05.txt": {
+    "log_file": "log_05.txt",
+    "service": "analytics-engine",
+    "expected_runbook_id": "RB-005",
+    "expected_category": "high_cpu_usage",
+    "should_escalate": false,
+    "description": "CPU utilization 99.4% and ThreadPoolExecutor starvation (matches RB-005)"
+  },
+  "log_06.txt": {
+    "log_file": "log_06.txt",
+    "service": "auth-service",
+    "expected_runbook_id": "RB-006",
+    "expected_category": "dns_resolution_failure",
+    "should_escalate": false,
+    "description": "socket.gaierror Errno -2 Name or service not known via CoreDNS (matches RB-006)"
+  },
+  "log_07.txt": {
+    "log_file": "log_07.txt",
+    "service": "inventory-service",
+    "expected_runbook_id": "RB-007",
+    "expected_category": "service_crashloopbackoff",
+    "should_escalate": false,
+    "description": "Liveness probe failed HTTP 500 resulting in CrashLoopBackOff (matches RB-007)"
+  },
+  "log_08.txt": {
+    "log_file": "log_08.txt",
+    "service": "telemetry-consumer",
+    "expected_runbook_id": "NONE",
+    "expected_category": "kafka_consumer_lag",
+    "should_escalate": true,
+    "description": "Kafka consumer partition lag and rebalance timeout (DELIBERATELY NO MATCHING RUNBOOK)"
+  },
+  "log_09.txt": {
+    "log_file": "log_09.txt",
+    "service": "model-inference-worker",
+    "expected_runbook_id": "NONE",
+    "expected_category": "gpu_driver_error",
+    "should_escalate": true,
+    "description": "NVIDIA CUDA driver ECC fault and kernel crash (DELIBERATELY NO MATCHING RUNBOOK)"
+  },
+  "log_10.txt": {
+    "log_file": "log_10.txt",
+    "service": "billing-sync",
+    "expected_runbook_id": "NONE",
+    "expected_category": "third_party_api_failure",
+    "should_escalate": true,
+    "description": "Third-party payment gateway 504 timeout and corrupted webhook HMAC (DELIBERATELY NO MATCHING RUNBOOK)"
+  }
+}

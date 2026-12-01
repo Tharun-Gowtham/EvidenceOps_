@@ -1,0 +1,4 @@
+2026-11-23 15:18:22.310 [WARN] [telemetry-consumer] [group-sync] Kafka consumer group rebalance in progress: generation=42 member_id=telemetry-worker-91a
+2026-11-23 15:18:45.901 [ERROR] [telemetry-consumer] ConsumerLagAlert: partition 7 lag exceeded threshold: current_lag=284912 records (max 50000)
+2026-11-23 15:19:02.114 [CRITICAL] [telemetry-consumer] CommitFailedException: Commit cannot be completed since the group has already rebalanced and assigned the partitions to another member
+2026-11-23 15:19:15.542 [FATAL] [telemetry-consumer] Kafka heartbeat timeout expired: broker marked client dead, offset commit rejected

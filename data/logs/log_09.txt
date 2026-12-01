@@ -1,0 +1,4 @@
+2026-11-23 20:41:09.112 [ERROR] [model-inference-worker] torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.20 GiB on device cuda:0
+2026-11-23 20:41:10.890 [FATAL] [nvidia-driver] NVRM: Xid (PCI:0000:07:00): 31, GPU reset requested due to uncorrectable ECC memory error
+2026-11-23 20:41:11.230 [CRITICAL] [model-inference-worker] RuntimeError: CUDA driver initialization failed with code 999: unknown driver error
+2026-11-23 20:41:12.015 [ERROR] [triton-server] Model instance 'transformer_v3' crashed during tensor forward pass due to GPU kernel fault

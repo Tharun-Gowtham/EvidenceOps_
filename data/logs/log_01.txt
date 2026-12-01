@@ -1,0 +1,4 @@
+2026-11-23 14:22:01.104 [ERROR] [order-service] [pool-worker-7] sqlalchemy.pool.QueuePool: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-23 14:22:01.108 [ERROR] [order-service] [pool-worker-7] InternalServerError: Failed to acquire database connection for order checkout transaction id=ord_98721
+2026-11-23 14:22:01.112 [CRITICAL] [order-service] [http-handler] HTTP 504 Gateway Timeout on POST /api/v1/orders/checkout - database pool exhausted
+2026-11-23 14:22:02.405 [WARN] [order-service] [health-check] /healthz database ping latency 32000ms > threshold 5000ms

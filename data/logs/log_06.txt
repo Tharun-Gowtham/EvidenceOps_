@@ -1,0 +1,4 @@
+2026-11-23 18:02:11.770 [ERROR] [auth-service] [worker-3] socket.gaierror: [Errno -2] Name or service not known: 'database.cluster.local'
+2026-11-23 18:02:12.115 [FATAL] [auth-service] dial tcp: lookup database.cluster.local on 10.96.0.10:53: read udp 10.244.1.5:41201->10.96.0.10:53: i/o timeout
+2026-11-23 18:02:13.402 [CRITICAL] [auth-service] DNS resolution failure: unable to resolve internal microservice endpoints via CoreDNS
+2026-11-23 18:02:14.050 [ERROR] [auth-service] Failed to connect to user identity store due to cluster DNS resolution error
